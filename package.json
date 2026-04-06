@@ -1,0 +1,14 @@
+{
+  "name": "pkcs11-signer",
+  "version": "1.0.0",
+  "description": "PKCS#11 Digital Signing API using hardware token (MiniLectore)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "pkcs11js": "^2.1.6",
+    "express": "^4.21.0"
+  }
+}
